@@ -44,9 +44,9 @@ Todo: turn this into a script in `admin-tools`
 
 	$ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
 	$ pyenv local 3.12.6  # or some other non-current version
-	$ pip install -e git+https://github.com/Mathics3/Mathics3-Module-Base.git#egg=pymathics
-	$ pip show pymathics
-	$ pip uninstall pymathics
+	$ pip install -e git+https://github.com/Mathics3/Mathics3-Module-Base.git#egg=mathics3-module-base
+	$ pip show mathics3-module-base
+	$ pip uninstall mathics3-module-base
 	$ popd
 
 # Make packages, check, and tag
