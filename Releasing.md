@@ -1,0 +1,84 @@
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [Get latest sources:](#get-latest-sources)
+- [Change version in version.py](#change-version-in-versionpy)
+- [Update ChangeLog:](#update-changelog)
+- [Update CHANGES.rst from ChangeLog. Then:](#update-changesrst-from-changelog-then)
+- [Check package from github](#check-package-from-github)
+- [Make packages, check, and tag](#make-packages-check-and-tag)
+- [Release on Github](#release-on-github)
+- [Get on PyPI](#get-on-pypi)
+- [Push and Pull tags:](#push-and-pull-tags)
+- [Move dist files to uploaded](#move-dist-files-to-uploaded)
+
+<!-- markdown-toc end -->
+
+# Get latest sources:
+
+    git pull
+
+# Change version in version.py
+
+    $ emacs pymathics/version.py
+    $ source pymathics/version.py
+    $ echo $__version__
+    $ git commit -m"Get ready for release $__version__" .
+
+
+# Update ChangeLog:
+
+    $ make ChangeLog
+
+#  Update CHANGES.rst from ChangeLog. Then:
+
+    $ emacs CHANGES.rst
+    $ git commit --amend .
+    $ git push   # get CI testing going early
+
+
+# Check package from github
+
+Todo: turn this into a script in `admin-tools`
+
+	$ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
+	$ pyenv local 3.12.6  # or some other non-current version
+	$ pip install -e git+https://github.com/Mathics3/Mathics-Module-Base.git#egg=pymathics
+	$ pip show pymathics
+	$ pip uninstall pymathics
+	$ popd
+
+# Make packages, check, and tag
+
+    $ twine check dist/pymathics-$__version__*
+
+# Release on Github
+
+Goto https://github.com/Mathics3/Mathics-Module-base/releases/new
+
+Set version, copy in `CHANGES.rst` item, upload binaries.
+
+Now check the *tagged* release. (Checking the untagged release was previously done).
+
+Todo: turn this into a script in `admin-tools`
+
+	$ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest
+	$ pushd /tmp/gittest
+	$ pyenv local 3.13.3
+	$ pip install -e git+https://github.com/Mathics3/Mathics-Module-Base.git@$__version__#egg=pymathics
+	$ pip uninstall pymathics
+	$ popd
+
+# Get on PyPI
+
+	$ twine upload --verbose dist/pymathics-${__version__}*
+
+Check on https://pypi.org/project/pymathics/
+
+# Push and Pull tags:
+
+    $ git pull --tags
+
+# Move dist files to uploaded
+
+	$ mv -v dist/pymathics-${__version__}* dist/uploaded
