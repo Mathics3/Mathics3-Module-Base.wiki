@@ -29,6 +29,7 @@
 # Update ChangeLog:
 
     $ make ChangeLog
+    $ codespell ChangeLog
 
 #  Update CHANGES.rst from ChangeLog. Then:
 
