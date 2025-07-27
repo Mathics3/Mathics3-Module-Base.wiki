@@ -55,7 +55,7 @@ Todo: turn this into a script in `admin-tools`
 
 # Release on Github
 
-Goto https://github.com/Mathics3/Mathics-Module-Base/releases/new
+Goto https://github.com/Mathics3/Mathics3-Module-Base/releases/new
 
 Set version, copy in `CHANGES.rst` item, upload binaries.
 
