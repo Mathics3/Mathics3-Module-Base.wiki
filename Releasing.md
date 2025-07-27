@@ -55,7 +55,7 @@ Todo: turn this into a script in `admin-tools`
 
 # Release on Github
 
-Goto https://github.com/Mathics3/Mathics-Module-base/releases/new
+Goto https://github.com/Mathics3/Mathics-Module-Base/releases/new
 
 Set version, copy in `CHANGES.rst` item, upload binaries.
 
@@ -66,7 +66,7 @@ Todo: turn this into a script in `admin-tools`
 	$ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest
 	$ pushd /tmp/gittest
 	$ pyenv local 3.13.3
-	$ pip install -e git+https://github.com/Mathics3/Mathics-Module-Base.git@$__version__#egg=pymathics
+	$ pip install -e git+https://github.com/Mathics3/Mathics-Module-Base.git@$__version__#egg=mathics3-module-base
 	$ pip uninstall pymathics
 	$ popd
 
