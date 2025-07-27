@@ -72,7 +72,7 @@ Todo: turn this into a script in `admin-tools`
 
 # Get on PyPI
 
-	$ twine upload --verbose dist/pymathics-${__version__}*
+	$ twine upload --verbose dist/mathics3_module_base-${__version__}*
 
 Check on https://pypi.org/project/pymathics/
 
@@ -82,4 +82,4 @@ Check on https://pypi.org/project/pymathics/
 
 # Move dist files to `uploaded`
 
-$ mv -v dist/pymathics-${__version__}* dist/uploaded
+$ mv -v dist/mathics3_module_base-${__version__}* dist/uploaded
