@@ -14,7 +14,7 @@
 
 <!-- markdown-toc end -->
 
-# Get latest sources:
+# Get the latest sources:
 
     git pull
 
@@ -38,13 +38,13 @@
     $ git push   # get CI testing going early
 
 
-# Check package from github
+# Check the package from GitHub
 
 Todo: turn this into a script in `admin-tools`
 
 	$ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
 	$ pyenv local 3.12.6  # or some other non-current version
-	$ pip install -e git+https://github.com/Mathics3/Mathics-Module-Base.git#egg=pymathics
+	$ pip install -e git+https://github.com/Mathics3/Mathics3-Module-Base.git#egg=pymathics
 	$ pip show pymathics
 	$ pip uninstall pymathics
 	$ popd
@@ -80,6 +80,6 @@ Check on https://pypi.org/project/pymathics/
 
     $ git pull --tags
 
-# Move dist files to uploaded
+# Move dist files to `uploaded`
 
-	$ mv -v dist/pymathics-${__version__}* dist/uploaded
+$ mv -v dist/pymathics-${__version__}* dist/uploaded
