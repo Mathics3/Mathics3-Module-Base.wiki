@@ -82,4 +82,4 @@ Check on https://pypi.org/project/pymathics/
 
 # Move dist files to `uploaded`
 
-$ mv -v dist/mathics3_module_base-${__version__}* dist/uploaded
+    $ mv -v dist/mathics3_module_base-${__version__}* dist/uploaded
