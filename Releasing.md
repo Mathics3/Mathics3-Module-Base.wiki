@@ -5,7 +5,7 @@
 - [Change version in version.py](#change-version-in-versionpy)
 - [Update ChangeLog:](#update-changelog)
 - [Update CHANGES.rst from ChangeLog. Then:](#update-changesrst-from-changelog-then)
-- [Check package from github](#check-package-from-github)
+- [Check package from GitHub](#check-package-from-github)
 - [Make packages, check, and tag](#make-packages-check-and-tag)
 - [Release on Github](#release-on-github)
 - [Get on PyPI](#get-on-pypi)
@@ -87,7 +87,7 @@ Todo: turn this into a script in `admin-tools`
 
 	$ twine upload --verbose dist/mathics3_module_base-${__version__}*
 
-Check on https://pypi.org/project/pymathics/
+Check on https://pypi.org/project/Mathics3-Module-Base/
 
 # Push and Pull tags:
 
@@ -96,3 +96,5 @@ Check on https://pypi.org/project/pymathics/
 # Move dist files to `uploaded`
 
     $ mv -v dist/mathics3_module_base-${__version__}* dist/uploaded
+
+Update `__version__` to `NEXT_VERSION.dev0`
