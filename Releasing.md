@@ -4,7 +4,7 @@
 - [Get latest sources:](#get-latest-sources)
 - [Change version in version.py](#change-version-in-versionpy)
 - [Update ChangeLog:](#update-changelog)
-- [Update CHANGES.rst from ChangeLog. Then:](#update-changesrst-from-changelog-then)
+- [Update CHANGES.rst from ChangeLog](#update-changesrst-from-changelog-then)
 - [Check package from GitHub](#check-package-from-github)
 - [Make packages, check, and tag](#make-packages-check-and-tag)
 - [Release on Github](#release-on-github)
@@ -43,7 +43,7 @@ If the diff looks like it captures the corrections:
     $ diff -u ChangeLog ChangeLog-spell-corrected > ChangeLog-spell-corrected.diff
 
 
-#  Update CHANGES.rst from ChangeLog. Then:
+#  Update CHANGES.rst from ChangeLog
 
     $ emacs CHANGES.rst
     $ git commit --amend .
