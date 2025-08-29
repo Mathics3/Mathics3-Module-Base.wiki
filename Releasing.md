@@ -63,6 +63,7 @@ Todo: turn this into a script in `admin-tools`
 
 # Make packages, check, and tag
 
+    $ make dist
     $ twine check dist/pymathics-$__version__*
 
 # Release on Github
