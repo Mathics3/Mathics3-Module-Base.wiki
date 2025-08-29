@@ -31,6 +31,18 @@
     $ make ChangeLog
     $ codespell ChangeLog
 
+If ChangeLog has spelling typos, make the corrections and:
+
+    $ cp ChangeLog ChangeLog-spell-corrected
+    $ mv ChangeLog.orig ChangeLog
+    $ make ChangeLog
+    $ diff -u ChangeLog ChangeLog-spell-corrected
+
+If the diff looks like it captures the corrections:
+
+    $ diff -u ChangeLog ChangeLog-spell-corrected > ChangeLog-spell-corrected.diff
+
+
 #  Update CHANGES.rst from ChangeLog. Then:
 
     $ emacs CHANGES.rst
@@ -65,7 +77,7 @@ Todo: turn this into a script in `admin-tools`
 
 	$ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest
 	$ pushd /tmp/gittest
-	$ pyenv local 3.13.3
+	$ pyenv local 3.13.5
 	$ pip install -e git+https://github.com/Mathics3/Mathics3-Module-Base.git@$__version__#egg=mathics3-module-base
 	$ pip uninstall pymathics
 	$ popd
