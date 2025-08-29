@@ -64,9 +64,9 @@ Todo: turn this into a script in `admin-tools`
 # Make packages, check, and tag
 
     $ make dist
-    $ twine check dist/pymathics-$__version__*
+    $ twine check dist/mathics3_module_base-$__version__*
 
-# Release on Github
+# Release on GitHub
 
 Goto https://github.com/Mathics3/Mathics3-Module-Base/releases/new
 
@@ -80,7 +80,7 @@ Todo: turn this into a script in `admin-tools`
 	$ pushd /tmp/gittest
 	$ pyenv local 3.13.5
 	$ pip install -e git+https://github.com/Mathics3/Mathics3-Module-Base.git@$__version__#egg=mathics3-module-base
-	$ pip uninstall pymathics
+	$ pip uninstall mathics3_module_base
 	$ popd
 
 # Get on PyPI
