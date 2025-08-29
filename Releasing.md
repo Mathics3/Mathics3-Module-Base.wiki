@@ -55,7 +55,7 @@ If the diff looks like it captures the corrections:
 Todo: turn this into a script in `admin-tools`
 
 	$ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-	$ pyenv local 3.12.6  # or some other non-current version
+	$ pyenv local 3.13.5  # or some other non-current version
 	$ pip install -e git+https://github.com/Mathics3/Mathics3-Module-Base.git#egg=mathics3-module-base
 	$ pip show mathics3-module-base
 	$ pip uninstall mathics3-module-base
