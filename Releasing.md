@@ -1,22 +1,24 @@
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
-- [Get latest sources:](#get-latest-sources)
+- [Get the latest sources:](#get-the-latest-sources)
 - [Change version in version.py](#change-version-in-versionpy)
 - [Update ChangeLog:](#update-changelog)
-- [Update CHANGES.rst from ChangeLog](#update-changesrst-from-changelog-then)
-- [Check package from GitHub](#check-package-from-github)
+- [Update CHANGES.rst from ChangeLog](#update-changesrst-from-changelog)
+- [Check the package from GitHub](#check-the-package-from-github)
 - [Make packages, check, and tag](#make-packages-check-and-tag)
-- [Release on Github](#release-on-github)
+- [Release on GitHub](#release-on-github)
 - [Get on PyPI](#get-on-pypi)
 - [Push and Pull tags:](#push-and-pull-tags)
-- [Move dist files to uploaded](#move-dist-files-to-uploaded)
+- [Move dist files to `uploaded`](#move-dist-files-to-uploaded)
 
 <!-- markdown-toc end -->
 
 # Get the latest sources:
 
     git pull
+
+If we are tracking an API change, check `.github/workflows` to see if we can use PyPI packages instead of GitHub repositories.
 
 # Change version in version.py
 
